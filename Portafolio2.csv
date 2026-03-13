@@ -1,0 +1,4 @@
+name,type,email,symbol,custodian,quantity,marketPrice,valuation,cost,commision,currency,costPrice
+portafolio2,renta variable,user2@example.com,AAPL,Merril Lynch,3000,0,0,750020,20,USD,250
+portafolio2,renta variable,user2@example.com,MSFT,Merril Lynch,500,0,0,210020,20,USD,420
+portafolio2,renta variable,user2@example.com,AMZN,Merril Lynch,20,0,0,3760,20,USD,187
